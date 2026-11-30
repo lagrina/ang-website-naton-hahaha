@@ -66,6 +66,14 @@
     border-collapse: collapse;
     font-size: 15px;
 }
+
+.eval_status_fin {
+    background-color: #90f0be;
+}
+
+.eval_status_unfin {
+    background-color: rgba(255, 255, 0, 0.521);
+}
 @keyframes cardReveal {
     from {
         opacity: 0;
